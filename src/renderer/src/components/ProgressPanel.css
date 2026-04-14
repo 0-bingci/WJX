@@ -1,0 +1,214 @@
+.progress-panel {
+  max-width: 780px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* 完成横幅 */
+.result-banner {
+  background: linear-gradient(135deg, #f6ffed, #d9f7be);
+  border: 1px solid #b7eb8f;
+  border-radius: 10px;
+  padding: 24px;
+  text-align: center;
+}
+
+.result-icon {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.result-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #237804;
+  margin-bottom: 6px;
+}
+
+.result-detail {
+  font-size: 14px;
+  color: #555;
+}
+
+.result-detail strong {
+  color: #237804;
+}
+
+/* 状态卡片 */
+.status-card {
+  background: white;
+  border-radius: 10px;
+  padding: 24px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.status-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.status-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.status-dot.running {
+  background: #1677ff;
+  animation: pulse 1.2s infinite;
+}
+
+.status-dot.idle {
+  background: #52c41a;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(0.8); }
+}
+
+.status-text {
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* 进度条 */
+.progress-bar-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.progress-bar {
+  flex: 1;
+  height: 10px;
+  background: #f0f0f0;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #1677ff, #40a9ff);
+  border-radius: 5px;
+  transition: width 0.4s ease;
+}
+
+.progress-label {
+  font-size: 13px;
+  color: #666;
+  width: 120px;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+/* 统计 */
+.stats-row {
+  display: flex;
+  gap: 16px;
+}
+
+.stat-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.stat-item.success { background: #f6ffed; }
+.stat-item.failed  { background: #fff2f0; }
+.stat-item.total   { background: #f0f5ff; }
+
+.stat-num {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.stat-item.success .stat-num { color: #52c41a; }
+.stat-item.failed  .stat-num { color: #ff4d4f; }
+.stat-item.total   .stat-num { color: #1677ff; }
+
+.stat-label {
+  font-size: 12px;
+  color: #888;
+  margin-top: 4px;
+}
+
+/* 日志 */
+.log-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.log-header {
+  padding: 12px 20px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #555;
+  border-bottom: 1px solid #f0f0f0;
+  background: #fafafa;
+}
+
+.log-body {
+  height: 220px;
+  overflow-y: auto;
+  padding: 10px 16px;
+  font-size: 13px;
+  font-family: 'Consolas', 'Monaco', monospace;
+}
+
+.log-empty {
+  color: #bbb;
+  padding: 8px 0;
+}
+
+.log-line {
+  padding: 4px 0;
+  line-height: 1.6;
+}
+
+.log-line.success { color: #389e0d; }
+.log-line.failed  { color: #cf1322; }
+.log-line.error   { color: #d46b08; }
+.log-line.info    { color: #888; }
+
+/* 操作 */
+.action-row {
+  display: flex;
+  justify-content: center;
+  padding: 4px 0 8px;
+}
+
+.btn-stop {
+  background: #ff4d4f;
+  color: white;
+  padding: 10px 48px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(255, 77, 79, 0.35);
+}
+.btn-stop:hover { background: #ff7875; }
+
+.btn-back {
+  background: white;
+  color: #555;
+  border: 1px solid #d9d9d9;
+  padding: 10px 48px;
+  font-size: 15px;
+  border-radius: 8px;
+}
+.btn-back:hover { border-color: #1677ff; color: #1677ff; }
